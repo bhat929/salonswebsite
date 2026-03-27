@@ -1,0 +1,13 @@
+packages:
+  "framer-motion": "For smooth scroll reveals and page animations"
+
+images:
+  - path: "artifacts/headline-salon/public/images/hero-bg.png"
+    description: "Luxury salon interior, dark and moody, warm golden lighting, out of focus aesthetic, elegant mirrors and chairs in the background, highly cinematic"
+    aspect_ratio: "16:9"
+
+notes:
+  - "Single page React application"
+  - "Using framer-motion for scroll animations"
+  - "Contact form uses UI toast only, no backend submission"
+  - "All booking actions redirect to WhatsApp"
